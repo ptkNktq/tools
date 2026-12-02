@@ -39,6 +39,7 @@ class KaniTileService : TileService() {
             Settings.Global.ADB_ENABLED,
             if (isOn) 0 else 1
         )
+        refresh()
     }
 
     private fun refresh() {
